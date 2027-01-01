@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "airports": {},
+  "training": {
+    "t1": "A4",
+    "t2": "C4",
+    "cdgout": "D",
+    "cdgback": "D"
+  }
+}
